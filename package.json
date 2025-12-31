@@ -1,0 +1,27 @@
+{
+  "name": "dmm-cast-webdav3",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "WebDAV streaming service for Debrid Media Manager Cast links",
+  "scripts": {
+    "build": "node scripts/generate-assets.js",
+    "deploy": "wrangler deploy --config wrangler.local.toml",
+    "dev": "wrangler dev --config wrangler.local.toml",
+    "tail": "wrangler tail --config wrangler.local.toml"
+  },
+  "keywords": [
+    "webdav",
+    "streaming",
+    "debrid-media-manager",
+    "dmm-cast"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@cloudflare/kv-asset-handler": "^0.4.1",
+    "hono": "^4.10.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.45.0"
+  }
+}
